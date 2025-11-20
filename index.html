@@ -43,14 +43,84 @@
         </div>
         <div class="hero-image">
             <div class="hero-image-placeholder">
-                <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="200" cy="200" r="150" fill="url(#gradient1)"/>
+                <svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
-                        <linearGradient id="gradient1" x1="50" y1="50" x2="350" y2="350">
+                        <linearGradient id="gradient1" x1="0" y1="0" x2="500" y2="400">
                             <stop offset="0%" stop-color="#667eea"/>
                             <stop offset="100%" stop-color="#764ba2"/>
                         </linearGradient>
+                        <linearGradient id="screenGradient" x1="0" y1="0" x2="300" y2="200">
+                            <stop offset="0%" stop-color="#1a202c"/>
+                            <stop offset="100%" stop-color="#2d3748"/>
+                        </linearGradient>
                     </defs>
+                    
+                    <!-- Background Circle -->
+                    <circle cx="250" cy="200" r="180" fill="url(#gradient1)" opacity="0.1"/>
+                    
+                    <!-- Laptop Base -->
+                    <rect x="100" y="220" width="300" height="20" rx="5" fill="#2d3748"/>
+                    <rect x="110" y="230" width="280" height="8" rx="2" fill="#1a202c"/>
+                    
+                    <!-- Laptop Screen -->
+                    <rect x="120" y="80" width="260" height="150" rx="8" fill="#4a5568"/>
+                    <rect x="130" y="90" width="240" height="130" rx="4" fill="url(#screenGradient)"/>
+                    
+                    <!-- Code Lines on Screen -->
+                    <line x1="150" y1="120" x2="200" y2="120" stroke="#48bb78" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="150" y1="140" x2="180" y2="140" stroke="#4299e1" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="150" y1="160" x2="220" y2="160" stroke="#ed8936" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="150" y1="180" x2="190" y2="180" stroke="#9f7aea" stroke-width="3" stroke-linecap="round"/>
+                    
+                    <!-- Code Brackets -->
+                    <text x="145" y="125" font-family="monospace" font-size="16" fill="#48bb78" font-weight="bold">&lt;</text>
+                    <text x="145" y="145" font-family="monospace" font-size="16" fill="#4299e1" font-weight="bold">/</text>
+                    <text x="145" y="165" font-family="monospace" font-size="16" fill="#ed8936" font-weight="bold">{</text>
+                    <text x="145" y="185" font-family="monospace" font-size="16" fill="#9f7aea" font-weight="bold">}</text>
+                    
+                    <!-- Floating Code Icons -->
+                    <g opacity="0.6">
+                        <!-- HTML Tag -->
+                        <rect x="350" y="100" width="40" height="30" rx="4" fill="#e53e3e" opacity="0.8"/>
+                        <text x="360" y="120" font-family="monospace" font-size="12" fill="white" font-weight="bold">HTML</text>
+                        
+                        <!-- CSS Tag -->
+                        <rect x="400" y="150" width="40" height="30" rx="4" fill="#3182ce" opacity="0.8"/>
+                        <text x="410" y="170" font-family="monospace" font-size="12" fill="white" font-weight="bold">CSS</text>
+                        
+                        <!-- JS Tag -->
+                        <rect x="360" y="200" width="40" height="30" rx="4" fill="#d69e2e" opacity="0.8"/>
+                        <text x="370" y="220" font-family="monospace" font-size="12" fill="white" font-weight="bold">JS</text>
+                    </g>
+                    
+                    <!-- Terminal Window -->
+                    <rect x="50" y="280" width="120" height="80" rx="6" fill="#1a202c" opacity="0.9"/>
+                    <rect x="55" y="285" width="110" height="20" rx="3" fill="#2d3748"/>
+                    <circle cx="65" cy="295" r="4" fill="#fc8181"/>
+                    <circle cx="80" cy="295" r="4" fill="#f6ad55"/>
+                    <circle cx="95" cy="295" r="4" fill="#68d391"/>
+                    <text x="60" y="315" font-family="monospace" font-size="10" fill="#68d391">$ npm start</text>
+                    <text x="60" y="335" font-family="monospace" font-size="10" fill="#68d391">$ git commit</text>
+                    <text x="60" y="350" font-family="monospace" font-size="10" fill="#4299e1">→</text>
+                    
+                    <!-- Browser Window -->
+                    <rect x="330" y="280" width="120" height="80" rx="6" fill="#ffffff" opacity="0.95"/>
+                    <rect x="335" y="285" width="110" height="20" rx="3" fill="#e2e8f0"/>
+                    <circle cx="345" cy="295" r="3" fill="#fc8181"/>
+                    <circle cx="355" cy="295" r="3" fill="#f6ad55"/>
+                    <circle cx="365" cy="295" r="3" fill="#68d391"/>
+                    <rect x="340" y="310" width="100" height="5" rx="2" fill="#cbd5e0"/>
+                    <rect x="340" y="320" width="80" height="5" rx="2" fill="#cbd5e0"/>
+                    <rect x="340" y="330" width="90" height="5" rx="2" fill="#cbd5e0"/>
+                    <rect x="340" y="340" width="70" height="5" rx="2" fill="#cbd5e0"/>
+                    
+                    <!-- Decorative Elements -->
+                    <circle cx="80" y="100" r="8" fill="#667eea" opacity="0.3">
+                        <animate attributeName="opacity" values="0.3;0.6;0.3" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="420" y="100" r="6" fill="#764ba2" opacity="0.3">
+                        <animate attributeName="opacity" values="0.3;0.6;0.3" dur="2.5s" repeatCount="indefinite"/>
+                    </circle>
                 </svg>
             </div>
         </div>
@@ -66,13 +136,48 @@
                     <div class="project-image">
                         <div class="project-image-placeholder">
                             <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="400" height="300" fill="url(#gradient2)"/>
                                 <defs>
                                     <linearGradient id="gradient2" x1="0" y1="0" x2="400" y2="300">
                                         <stop offset="0%" stop-color="#f093fb"/>
                                         <stop offset="100%" stop-color="#f5576c"/>
                                     </linearGradient>
                                 </defs>
+                                <!-- Background -->
+                                <rect width="400" height="300" fill="url(#gradient2)"/>
+                                
+                                <!-- Browser Window -->
+                                <rect x="50" y="40" width="300" height="200" rx="8" fill="#ffffff"/>
+                                <rect x="55" y="45" width="290" height="30" rx="4" fill="#e2e8f0"/>
+                                <circle cx="70" cy="60" r="5" fill="#fc8181"/>
+                                <circle cx="85" cy="60" r="5" fill="#f6ad55"/>
+                                <circle cx="100" cy="60" r="5" fill="#68d391"/>
+                                
+                                <!-- Web UI Components -->
+                                <!-- Header -->
+                                <rect x="60" y="85" width="280" height="25" rx="4" fill="#667eea" opacity="0.8"/>
+                                <rect x="70" y="90" width="60" height="15" rx="2" fill="#ffffff" opacity="0.9"/>
+                                
+                                <!-- Cards -->
+                                <rect x="60" y="120" width="130" height="80" rx="6" fill="#f7fafc" stroke="#e2e8f0" stroke-width="2"/>
+                                <rect x="70" y="130" width="110" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="70" y="145" width="80" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="70" y="160" width="90" height="8" rx="2" fill="#cbd5e0"/>
+                                <circle cx="115" cy="180" r="15" fill="#f093fb" opacity="0.6"/>
+                                
+                                <rect x="210" y="120" width="130" height="80" rx="6" fill="#f7fafc" stroke="#e2e8f0" stroke-width="2"/>
+                                <rect x="220" y="130" width="110" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="220" y="145" width="80" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="220" y="160" width="90" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="265" y="175" width="50" height="20" rx="4" fill="#f5576c" opacity="0.6"/>
+                                
+                                <!-- Button -->
+                                <rect x="60" y="210" width="100" height="20" rx="10" fill="#667eea"/>
+                                
+                                <!-- Code Icon -->
+                                <g transform="translate(280, 200)">
+                                    <rect x="0" y="0" width="40" height="30" rx="4" fill="#1a202c" opacity="0.8"/>
+                                    <text x="8" y="20" font-family="monospace" font-size="12" fill="#68d391">&lt;/&gt;</text>
+                                </g>
                             </svg>
                         </div>
                     </div>
@@ -95,13 +200,47 @@
                     <div class="project-image">
                         <div class="project-image-placeholder">
                             <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="400" height="300" fill="url(#gradient3)"/>
                                 <defs>
                                     <linearGradient id="gradient3" x1="0" y1="0" x2="400" y2="300">
                                         <stop offset="0%" stop-color="#4facfe"/>
                                         <stop offset="100%" stop-color="#00f2fe"/>
                                     </linearGradient>
                                 </defs>
+                                <!-- Background -->
+                                <rect width="400" height="300" fill="url(#gradient3)"/>
+                                
+                                <!-- Mobile Phone 1 -->
+                                <rect x="80" y="50" width="100" height="180" rx="20" fill="#1a202c"/>
+                                <rect x="90" y="60" width="80" height="160" rx="10" fill="#ffffff"/>
+                                <rect x="95" y="65" width="70" height="25" rx="4" fill="#4facfe"/>
+                                <circle cx="130" cy="100" r="20" fill="#00f2fe" opacity="0.3"/>
+                                <rect x="100" y="120" width="60" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="100" y="135" width="50" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="100" y="150" width="55" height="8" rx="2" fill="#cbd5e0"/>
+                                <rect x="100" y="180" width="60" height="30" rx="6" fill="#4facfe"/>
+                                
+                                <!-- Mobile Phone 2 -->
+                                <rect x="220" y="70" width="100" height="180" rx="20" fill="#1a202c"/>
+                                <rect x="230" y="80" width="80" height="160" rx="10" fill="#ffffff"/>
+                                <rect x="235" y="85" width="70" height="20" rx="4" fill="#00f2fe"/>
+                                <rect x="240" y="115" width="60" height="40" rx="4" fill="#e2e8f0"/>
+                                <rect x="245" y="120" width="50" height="6" rx="2" fill="#cbd5e0"/>
+                                <rect x="245" y="130" width="45" height="6" rx="2" fill="#cbd5e0"/>
+                                <rect x="245" y="140" width="40" height="6" rx="2" fill="#cbd5e0"/>
+                                <rect x="250" y="165" width="50" height="25" rx="6" fill="#00f2fe"/>
+                                <rect x="250" y="195" width="50" height="25" rx="6" fill="#4facfe" opacity="0.6"/>
+                                
+                                <!-- App Icons -->
+                                <rect x="120" y="240" width="30" height="30" rx="6" fill="#ffffff" opacity="0.9"/>
+                                <rect x="200" y="240" width="30" height="30" rx="6" fill="#ffffff" opacity="0.9"/>
+                                <rect x="280" y="240" width="30" height="30" rx="6" fill="#ffffff" opacity="0.9"/>
+                                
+                                <!-- React Logo -->
+                                <g transform="translate(320, 50)">
+                                    <circle cx="20" cy="20" r="15" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.6"/>
+                                    <circle cx="20" cy="20" r="10" fill="none" stroke="#4facfe" stroke-width="2" opacity="0.6"/>
+                                    <circle cx="20" cy="20" r="5" fill="#00f2fe" opacity="0.8"/>
+                                </g>
                             </svg>
                         </div>
                     </div>
@@ -124,13 +263,64 @@
                     <div class="project-image">
                         <div class="project-image-placeholder">
                             <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="400" height="300" fill="url(#gradient4)"/>
                                 <defs>
                                     <linearGradient id="gradient4" x1="0" y1="0" x2="400" y2="300">
                                         <stop offset="0%" stop-color="#43e97b"/>
                                         <stop offset="100%" stop-color="#38f9d7"/>
                                     </linearGradient>
                                 </defs>
+                                <!-- Background -->
+                                <rect width="400" height="300" fill="url(#gradient4)"/>
+                                
+                                <!-- Dashboard Background -->
+                                <rect x="30" y="30" width="340" height="240" rx="8" fill="#ffffff" opacity="0.95"/>
+                                
+                                <!-- Bar Chart -->
+                                <g transform="translate(50, 50)">
+                                    <text x="0" y="0" font-family="sans-serif" font-size="14" font-weight="600" fill="#1a202c">Sales Data</text>
+                                    <!-- Bars -->
+                                    <rect x="0" y="30" width="30" height="80" rx="4" fill="#43e97b"/>
+                                    <rect x="40" y="50" width="30" height="60" rx="4" fill="#38f9d7"/>
+                                    <rect x="80" y="20" width="30" height="90" rx="4" fill="#43e97b"/>
+                                    <rect x="120" y="40" width="30" height="70" rx="4" fill="#38f9d7"/>
+                                    <rect x="160" y="60" width="30" height="50" rx="4" fill="#43e97b"/>
+                                    <rect x="200" y="35" width="30" height="75" rx="4" fill="#38f9d7"/>
+                                    <rect x="240" y="25" width="30" height="85" rx="4" fill="#43e97b"/>
+                                </g>
+                                
+                                <!-- Line Chart -->
+                                <g transform="translate(50, 150)">
+                                    <text x="0" y="0" font-family="sans-serif" font-size="14" font-weight="600" fill="#1a202c">Growth Trend</text>
+                                    <polyline points="0,50 40,40 80,30 120,35 160,25 200,20 240,15 280,10" 
+                                              fill="none" stroke="#43e97b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="0" cy="50" r="4" fill="#43e97b"/>
+                                    <circle cx="80" cy="30" r="4" fill="#43e97b"/>
+                                    <circle cx="160" cy="25" r="4" fill="#43e97b"/>
+                                    <circle cx="240" cy="15" r="4" fill="#43e97b"/>
+                                    <circle cx="280" cy="10" r="4" fill="#43e97b"/>
+                                </g>
+                                
+                                <!-- Pie Chart -->
+                                <g transform="translate(300, 50)">
+                                    <circle cx="50" cy="50" r="40" fill="#e2e8f0"/>
+                                    <path d="M 50,10 A 40,40 0 0,1 85,25 L 50,50 Z" fill="#43e97b"/>
+                                    <path d="M 85,25 A 40,40 0 0,1 50,90 L 50,50 Z" fill="#38f9d7"/>
+                                    <path d="M 50,90 A 40,40 0 0,1 10,50 L 50,50 Z" fill="#43e97b" opacity="0.7"/>
+                                    <path d="M 10,50 A 40,40 0 0,1 50,10 L 50,50 Z" fill="#38f9d7" opacity="0.7"/>
+                                </g>
+                                
+                                <!-- Stats Cards -->
+                                <rect x="50" y="220" width="80" height="35" rx="6" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1"/>
+                                <text x="60" y="235" font-family="sans-serif" font-size="10" fill="#718096">Total Users</text>
+                                <text x="60" y="250" font-family="sans-serif" font-size="16" font-weight="700" fill="#43e97b">12.5K</text>
+                                
+                                <rect x="150" y="220" width="80" height="35" rx="6" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1"/>
+                                <text x="160" y="235" font-family="sans-serif" font-size="10" fill="#718096">Revenue</text>
+                                <text x="160" y="250" font-family="sans-serif" font-size="16" font-weight="700" fill="#38f9d7">$45K</text>
+                                
+                                <rect x="250" y="220" width="80" height="35" rx="6" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1"/>
+                                <text x="260" y="235" font-family="sans-serif" font-size="10" fill="#718096">Growth</text>
+                                <text x="260" y="250" font-family="sans-serif" font-size="16" font-weight="700" fill="#43e97b">+24%</text>
                             </svg>
                         </div>
                     </div>
